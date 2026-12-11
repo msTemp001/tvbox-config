@@ -1,0 +1,8 @@
+# B站 cookie 模板 —— 请勿把真实 cookie 提交到 public 仓库！
+# 1. 电脑浏览器登录 bilibili.com
+# 2. F12 → Network → 刷新页面 → 点任意 api.bilibili.com 请求 → Request Headers → Cookie
+# 3. 复制整行 Cookie 值，粘贴到下面，删掉本行和注释行，只保留 cookie 本身
+# 4. 保存为纯文本，放到电视内部存储：/sdcard/XYQTVBox/bilicookie.txt
+#    可用 TVBox 推送网页 http://192.168.123.18:9978/ 的文件上传，或 adb push
+# 5. SESSDATA 一般 1 个月左右过期，过期后 B站源会失效，重复上面步骤更新即可
+SESSDATA=替换为你的SESSDATA; bili_jct=替换为你的bili_jct; DedeUserID=替换为你的UID; DedeUserID__ckMd5=替换为ckMd5; sid=替换为sid
