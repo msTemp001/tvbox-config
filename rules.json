@@ -2,39 +2,16 @@
   "upstream": [
     "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json"
   ],
-  "keep_prefix": [
-    "tv_pref-007_",
-    "bili"
-  ],
+  "keep_prefix": [],
   "drop_contains": [
     "push",
     "Push",
     "急救"
   ],
-  "custom_sites": [
-    {
-      "key": "bili_home",
-      "name": "📺B站·首页推荐",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/msTemp001/tvbox-config/main/biliext/Bili.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
-    },
-    {
-      "key": "bili_bangumi",
-      "name": "📺B站·追番",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/msTemp001/tvbox-config/main/biliext/Bangumi.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
-    }
-  ]
+  "custom_sites": [],
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar",
+  "jar_replace": {
+    "http://home.jundie.top:81/jar/": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/",
+    "https://qist.wyfc.qzz.io/": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/"
+  }
 }

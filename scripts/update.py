@@ -60,18 +60,19 @@ def main():
     base["sites"] = sites
     base["warning"] = "私人聚合配置，仅供个人学习交流。"
 
-    # --- 修复：两个 jar 的类互补，必须按类分配 ---
-    # dex 实测：Yoursmile.jar 含 Czsapp/Kkys/... 小盒子类但无 BiliGuard；
-    #           饭太硬 spider.jar 含 Bili/BiliGuard 但无小盒子类。
-    ysm_jar = "http://xhztv.top/xhz/Yoursmile.jar"
-    fan_jar = "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
-    base["spider"] = ysm_jar
-    for s in sites:
-        api = str(s.get("api", ""))
-        if api in ("csp_Bili", "csp_BiliGuard", "csp_BiliYsGuard"):
-            s["jar"] = fan_jar
-        elif api.startswith("csp_"):
-            s["jar"] = ysm_jar
+    # --- 按 rules.json 修复：统一 spider + 替换不可达 jar ---
+    if rules.get("spider"):
+        base["spider"] = rules["spider"]
+    jar_replace = rules.get("jar_replace", {})
+    if jar_replace:
+        for s in sites:
+            j = str(s.get("jar", ""))
+            if not j:
+                continue
+            for bad, good in jar_replace.items():
+                if bad in j:
+                    s["jar"] = j.replace(bad, good)
+                    break
 
     repo = os.environ.get("GITHUB_REPOSITORY", "msTemp001/tvbox-config").split("/")[-1]
     text = json.dumps(base, ensure_ascii=False, indent=2).replace("__REPO__", repo)
