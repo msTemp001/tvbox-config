@@ -60,6 +60,17 @@ def main():
     base["sites"] = sites
     base["warning"] = "私人聚合配置，仅供个人学习交流。"
 
+    # --- 修复：统一 jar，避免 35 个源指向同一个 jar 造成加载冲突 ---
+    # 顶层 spider 用饭太硬 fan.jar（含全部 csp_ 类）；小盒子源去掉独立 jar，统一走顶层
+    fan_jar = "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+    base["spider"] = fan_jar
+    for s in sites:
+        api = str(s.get("api", ""))
+        if api.startswith("csp_") and api not in ("csp_Bili", "csp_BiliGuard", "csp_BiliYsGuard"):
+            s.pop("jar", None)
+        elif api in ("csp_Bili", "csp_BiliGuard", "csp_BiliYsGuard"):
+            s["jar"] = fan_jar
+
     repo = os.environ.get("GITHUB_REPOSITORY", "msTemp001/tvbox-config").split("/")[-1]
     text = json.dumps(base, ensure_ascii=False, indent=2).replace("__REPO__", repo)
     with open(OUT_PATH, "w", encoding="utf-8") as f:

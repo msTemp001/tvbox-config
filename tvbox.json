@@ -1,5 +1,5 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar",
   "wallpaper": "https://www.loliapi.com/acg/",
   "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
   "sites": [
@@ -10,7 +10,8 @@
       "api": "csp_BiliYsGuard",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
     },
     {
       "key": "bilibili",
@@ -27,7 +28,8 @@
       },
       "ext": {
         "json": "https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--47a8ff0e68559a89a9a75b37d09a2b0854dc5a8a/bili001.txt"
-      }
+      },
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
     },
     {
       "key": "tv_pref-007_csp_Czsapp",
@@ -37,8 +39,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "https://www.czzy55.com/",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "https://www.czzy55.com/"
     },
     {
       "key": "tv_pref-007_csp_YQKan",
@@ -47,8 +48,7 @@
       "api": "csp_YQKan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_csp_NanGua",
@@ -58,8 +58,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "changeable": 1
     },
     {
       "key": "tv_pref-007_酷看",
@@ -69,8 +68,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "changeable": 1
     },
     {
       "key": "tv_pref-007_率率",
@@ -82,8 +80,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "ext": "FbjSZ1FapovNr0QF4QvEpcoxb5gWXdQJE2MXqLG6ykBcSsOR7TnDygTd5bXnCjGuLD/PknUhkn0yQ2NzCIxgZAkPAofMgEqVYlhBvnhU8N1VerP8K2NTNgP+NxESztO6",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "FbjSZ1FapovNr0QF4QvEpcoxb5gWXdQJE2MXqLG6ykBcSsOR7TnDygTd5bXnCjGuLD/PknUhkn0yQ2NzCIxgZAkPAofMgEqVYlhBvnhU8N1VerP8K2NTNgP+NxESztO6"
     },
     {
       "key": "tv_pref-007_萌米",
@@ -94,8 +91,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 0,
-      "ext": "FbjDcUxPqpfNr0QF4QvEpcoxMMdAA5wQTClJt+Hxgw4VXJLfrTSRjQjA6r70U2ONX3iG4lQWk1cgXQMSUZpbUzIYJ6iQs3+gcUVDp1lz6rcrGqDtCW4hfAf9JSR025m0+TGWMsZkVg==",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "FbjDcUxPqpfNr0QF4QvEpcoxMMdAA5wQTClJt+Hxgw4VXJLfrTSRjQjA6r70U2ONX3iG4lQWk1cgXQMSUZpbUzIYJ6iQs3+gcUVDp1lz6rcrGqDtCW4hfAf9JSR025m0+TGWMsZkVg=="
     },
     {
       "key": "tv_pref-007_csp_Jianpian",
@@ -105,8 +101,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "http://api2.rinhome.com",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://api2.rinhome.com"
     },
     {
       "key": "tv_pref-007_csp_DiDuan",
@@ -115,8 +110,7 @@
       "api": "csp_Ddrk",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 0
     },
     {
       "key": "tv_pref-007_csp_Auete",
@@ -126,8 +120,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://auete.pro/",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "https://auete.pro/"
     },
     {
       "key": "tv_pref-007_csp_MLYS",
@@ -138,8 +131,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "ext": "https://www.maolvys.com/",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "https://www.maolvys.com/"
     },
     {
       "key": "tv_pref-007_csp_Xinsj",
@@ -149,8 +141,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://www.hdmyy.com/",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "https://www.hdmyy.com/"
     },
     {
       "key": "tv_pref-007_csp_Bttwoo",
@@ -159,8 +150,7 @@
       "api": "csp_Bttwoo",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_csp_Lib",
@@ -170,8 +160,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://www.libvio.pw/",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "https://www.libvio.pw/"
     },
     {
       "key": "tv_pref-007_csp_Kuaikan",
@@ -180,8 +169,7 @@
       "api": "csp_Kuaikan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_csp_Kunyu77",
@@ -190,8 +178,7 @@
       "api": "csp_Kunyu77",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_360",
@@ -201,8 +188,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "changeable": 1
     },
     {
       "key": "tv_pref-007_csp_SixV",
@@ -212,8 +198,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "http://www.xb6v.com/",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://www.xb6v.com/"
     },
     {
       "key": "tv_pref-007_csp_Anime1",
@@ -222,8 +207,7 @@
       "api": "csp_Anime1",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_csp_Dm84",
@@ -232,8 +216,7 @@
       "api": "csp_Dm84",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_Ying",
@@ -242,8 +225,7 @@
       "api": "csp_Ying",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_csp_Ysj",
@@ -252,8 +234,7 @@
       "api": "csp_Ysj",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_csp_Duanju",
@@ -264,8 +245,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "ext": "http://aiduanju.vip/",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://aiduanju.vip/"
     },
     {
       "key": "tv_pref-007_csp_Yj1211",
@@ -274,8 +254,7 @@
       "api": "csp_Yj1211",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_csp_Kanqiu",
@@ -285,8 +264,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 0,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "changeable": 0
     },
     {
       "key": "tv_pref-007_csp_WoGG",
@@ -297,8 +275,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 0,
-      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$https://www.wogg.xyz/$$$弹",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$https://www.wogg.xyz/$$$弹"
     },
     {
       "key": "tv_pref-007_YiSo",
@@ -309,8 +286,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 0,
-      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
     },
     {
       "key": "tv_pref-007_PanSou",
@@ -321,8 +297,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 0,
-      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
     },
     {
       "key": "tv_pref-007_UpYun",
@@ -333,8 +308,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 0,
-      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
     },
     {
       "key": "tv_pref-007_PanSearch",
@@ -345,8 +319,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 0,
-      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
     },
     {
       "key": "tv_pref-007_Dovx",
@@ -357,8 +330,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 0,
-      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
     },
     {
       "key": "tv_pref-007_Zhaozy",
@@ -369,8 +341,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 0,
-      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$lmok37266@bazatek.com$$$Yoursmile",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd$$$lmok37266@bazatek.com$$$Yoursmile"
     },
     {
       "key": "tv_pref-007_csp_Nbys",
@@ -379,8 +350,7 @@
       "api": "csp_NiNi",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_csp_trj",
@@ -389,8 +359,7 @@
       "api": "csp_Tangrenjie",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_csp_DouDou",
@@ -399,8 +368,7 @@
       "api": "csp_DouDou",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "filterable": 1
     },
     {
       "key": "tv_pref-007_Aid",
@@ -410,8 +378,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
-      "changeable": 0,
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
+      "changeable": 0
     },
     {
       "key": "bili_home",
