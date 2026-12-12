@@ -798,7 +798,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "https://lgyy.tv/vodshow/{cateId}--------{catePg}---.html",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/top98_1.jar"
     },
     {
       "key": "tv_pref-006_csp_xb_lgyys",
@@ -809,7 +809,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "https://lgyy.tv/vodshow/{cateId}--------{catePg}---.html",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/top98_1.jar"
     },
     {
       "key": "tv_pref-007_csp_Czsapp",
@@ -1182,7 +1182,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/top98_1.jar"
     },
     {
       "key": "tv_pref-006_nbys",
@@ -1192,7 +1192,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/top98_1.jar"
     },
     {
       "key": "tv_pref-006_Gitcafe",
@@ -1204,7 +1204,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "token;desc",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/top98_1.jar"
     },
     {
       "key": "tv_pref-006_upyunsou",
@@ -1216,7 +1216,7 @@
       "playerType": 1,
       "filterable": 0,
       "ext": "token;asc",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/top98_1.jar"
     },
     {
       "key": "tv_pref-006_yisou",
@@ -1227,7 +1227,7 @@
       "quickSearch": 1,
       "playerType": 1,
       "filterable": 0,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/top98_1.jar"
     },
     {
       "key": "tv_pref-006_AliPS",
@@ -1238,7 +1238,7 @@
       "playerType": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/top98_1.jar"
     },
     {
       "key": "tv_back-023_csp_SNzy",
@@ -1662,7 +1662,7 @@
         ]
       },
       "timeout": 60,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar"
     },
     {
       "key": "tv_back-017_快映",
@@ -1680,7 +1680,7 @@
         ]
       },
       "timeout": 60,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar"
     },
     {
       "key": "tv_back-017_花卷",
@@ -1698,7 +1698,7 @@
         ]
       },
       "timeout": 60,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar"
     },
     {
       "key": "tv_back-017_搬运",
@@ -1708,7 +1708,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar"
     },
     {
       "key": "tv_back-017_指南",
@@ -1723,7 +1723,7 @@
         ]
       },
       "timeout": 60,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar"
     },
     {
       "key": "tv_back-017_茉莉",
@@ -1739,7 +1739,7 @@
         ]
       },
       "timeout": 60,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar"
     },
     {
       "key": "tv_back-017_泡沫",
@@ -1758,7 +1758,7 @@
         ]
       },
       "timeout": 60,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar"
     },
     {
       "key": "tv_back-017_爱盼",
@@ -1768,7 +1768,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar"
     },
     {
       "key": "tv_back-017_移动",
@@ -1778,7 +1778,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/spider.jar"
     },
     {
       "key": "tv_back-016_玩偶",
@@ -1792,7 +1792,7 @@
       "ext": {
         "Cloud-drive": "tvfan/Cloud-drive.txt"
       },
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt"
     },
     {
       "key": "tv_back-024_暴風",
@@ -1926,7 +1926,7 @@
         "🌨秋雨分享": "https://share.laowang.me",
         "💦讯维云盘": "https://pan.xwbeta.com"
       },
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/top98_1.jar"
     }
   ],
   "parses": [
@@ -3022,7 +3022,7 @@
     }
   ],
   "homepage": "https://www.tvbox.org/",
-  "warning": "私人聚合配置（含厂长/影视，无自建B站），仅供个人学习交流。",
+  "warning": "私人聚合配置，仅供个人学习交流。",
   "rules": [
     {
       "name": "proxy",
