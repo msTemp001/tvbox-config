@@ -1,35 +1,16 @@
-name: Update TVBox Config
+name: Update TVBox Config (manual only)
 
+# 注意：tvbox.json 为人工维护的最终精选配置，禁止自动更新覆盖。
+# 需要更新时，在本地改好 tvbox.json 后手动 git push。
 on:
-  schedule:
-    # UTC 06:00 / 18:00 = 北京时间 14:00 / 02:00
-    - cron: "0 6,18 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  build:
+  noop:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Merge upstream configs
-        run: python scripts/update.py
-
-      - name: Commit if changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add tvbox.json
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: auto update tvbox.json"
-            git push
-          else
-            echo "No changes, skip push."
-          fi
+      - name: No automatic update
+        run: echo "tvbox.json is manually maintained; automatic update is disabled."
